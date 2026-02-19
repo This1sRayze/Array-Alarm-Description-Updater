@@ -1,0 +1,104 @@
+{
+  "tags": [
+    {
+      "name": "SystemA",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "TemperatureAlarm",
+          "tagType": "UdtInstance",
+          "parameters": {
+            "DataBlock": {
+              "value": "SystemA"
+            }
+          },
+          "tags": [
+            {
+              "name": "Configuration",
+              "tagType": "Folder",
+              "tags": [
+                {
+                  "name": "Alarm_Description",
+                  "value": []
+                },
+                {
+                  "name": "Status_Description",
+                  "value": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PressureAlarm",
+          "tagType": "UdtInstance",
+          "parameters": {
+            "DataBlock": {
+              "value": "SystemA"
+            }
+          },
+          "tags": [
+            {
+              "name": "Configuration",
+              "tagType": "Folder",
+              "tags": [
+                {
+                  "name": "Fault_Description",
+                  "value": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SystemB",
+      "tagType": "Folder",
+      "tags": [
+        {
+          "name": "VibrationAlarm",
+          "tagType": "UdtInstance",
+          "parameters": {
+            "DataBlock": {
+              "value": "SystemB"
+            }
+          },
+          "tags": [
+            {
+              "name": "Configuration",
+              "tagType": "Folder",
+              "tags": [
+                {
+                  "name": "Alarm_Description",
+                  "value": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FlowAlarm",
+          "tagType": "UdtInstance",
+          "parameters": {
+            "DataBlock": {
+              "value": "SystemB"
+            }
+          },
+          "tags": [
+            {
+              "name": "Configuration",
+              "tagType": "Folder",
+              "tags": [
+                {
+                  "name": "Status_Description",
+                  "value": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
